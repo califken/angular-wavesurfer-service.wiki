@@ -8,8 +8,6 @@ Wavesurfer.js is a customizable audio waveform visualization, built on top of We
 
 Try this out on [stackblitz](https://stackblitz.com/edit/angular-wavesurfer-service?file=src/app/app.component.ts)
 
-https://stackblitz.com/edit/angular-ivy-nzpc53?file=src%2Fapp%2Fapp.component.html
-
 ## Installation
 
 Use your favorite package manager / [npm](https://www.npmjs.com/package/npm) to install.
